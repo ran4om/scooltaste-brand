@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>sCOOLtaste · Brand Identity, Logos & App Mockups</title>
+<meta name="description" content="Three logo directions, full campus brand system, interactive mobile app prototype, and naming pressure-test for sCOOLtaste." />
+<meta name="theme-color" content="#1738E6" />
+<meta property="og:title" content="sCOOLtaste · Brand Identity & App Mockups" />
+<meta property="og:description" content="Explore three logo concepts, the daylight campus brand system, and a clickable iPhone prototype." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="/assets/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --cobalt: #1738E6;
+    --cobalt-deep: #0E25A8;
+    --yellow: #FFD426;
+    --red: #E8412C;
+    --red-soft: #FDECE9;
+    --chalk: #F7F5F0;
+    --chalk-2: #ECE8DD;
+    --surface: #FFFFFF;
+    --ink: #121316;
+    --ink-soft: #4B4E57;
+    --ink-muted: #6C707B;
+    --line: rgba(18, 19, 22, 0.11);
+    --line-strong: rgba(18, 19, 22, 0.2);
+    --green: #15803D;
+
+    --font-display: "Archivo", "Avenir Next", "Helvetica Neue", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--chalk);
+    color: var(--ink);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--chalk);
+    color: var(--ink);
+    font-family: var(--font-display);
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    font-family: inherit;
+    touch-action: manipulation;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ===================== STICKY NAV ===================== */
+  .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(247, 245, 240, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 58px;
+  }
+
+  .nav-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: -0.03em;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 4px 0;
+  }
+
+  .nav-links::-webkit-scrollbar { display: none; }
+
+  .nav-link {
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 11px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: background 150ms ease, color 150ms ease;
+  }
+
+  .nav-link:hover {
+    color: var(--ink);
+    background: rgba(18, 19, 22, 0.06);
+  }
+
+  .nav-link.active {
+    background: var(--cobalt);
+    color: #FFFFFF;
+  }
+
+  /* ===================== HERO (DRENCHED COBALT) ===================== */
+  .hero {
+    background: var(--cobalt);
+    color: #FFFFFF;
+    padding: 44px 0 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .hero-logo {
+    margin-bottom: 18px;
+    max-width: 310px;
+  }
+
+  .hero-logo svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    line-height: 1.07;
+  }
+
+  .hero-lead {
+    margin: 0 0 24px;
+    font-size: clamp(15px, 2.2vw, 17.5px);
+    color: rgba(255, 255, 255, 0.86);
+    max-width: 52ch;
+    line-height: 1.5;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary-yellow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    background: var(--yellow);
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 13px 18px;
+    border-radius: 12px;
+    border: 2px solid var(--ink);
+    box-shadow: 0 3px 0 var(--ink);
+    transition: transform 140ms ease, box-shadow 140ms ease;
+    min-height: 46px;
+  }
+
+  .btn-primary-yellow:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--ink);
+  }
+
+  .btn-ghost-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.13);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 13px 18px;
+    border-radius: 12px;
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    min-height: 46px;
+  }
+
+  .hero-ticket {
+    background: var(--chalk);
+    color: var(--ink);
+    border-radius: 18px;
+    border: 2px solid var(--ink);
+    box-shadow: 6px 6px 0 rgba(18, 19, 22, 0.32);
+    overflow: hidden;
+    transform: rotate(1.4deg);
+  }
+
+  .hero-ticket-top {
+    background: var(--yellow);
+    padding: 12px 16px;
+    border-bottom: 2px dashed rgba(18, 19, 22, 0.25);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 800;
+  }
+
+  .hero-ticket-body {
+    padding: 16px;
+  }
+
+  .hero-ticket-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(18, 19, 22, 0.08);
+    font-size: 13px;
+  }
+
+  .hero-ticket-row:last-child { border-bottom: none; }
+
+  .hero-ticket-k {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-muted);
+    font-weight: 700;
+  }
+
+  .hero-ticket-v {
+    font-weight: 800;
+    text-align: right;
+  }
+
+  /* ===================== SECTIONS ===================== */
+  .section {
+    padding: 52px 0;
+    scroll-margin-top: 62px;
+  }
+
+  .section-border {
+    border-top: 1px solid var(--line);
+  }
+
+  .section-dark {
+    background: var(--ink);
+    color: var(--chalk);
+  }
+
+  .sec-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+  }
+
+  .sec-title {
+    margin: 0 0 6px;
+    font-size: clamp(23px, 4vw, 31px);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+
+  .sec-desc {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    max-width: 56ch;
+  }
+
+  .section-dark .sec-desc {
+    color: #A5AAB6;
+  }
+
+  /* ===================== SECTION 1: LOGOS ===================== */
+  .stage-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+
+  .pill-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pill-btn {
+    appearance: none;
+    border: 1.5px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 8px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    min-height: 38px;
+    transition: all 140ms ease;
+  }
+
+  .pill-btn:hover { color: var(--ink); border-color: var(--ink); }
+
+  .pill-btn.active {
+    background: var(--cobalt);
+    border-color: var(--cobalt);
+    color: #FFFFFF;
+  }
+
+  .dl-btn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 1.5px solid var(--ink);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 8px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    min-height: 38px;
+  }
+
+  .dl-btn:hover {
+    background: var(--ink);
+    color: #FFFFFF;
+  }
+
+  .logo-stage {
+    border-radius: 18px;
+    padding: 16px 22px 26px;
+    min-height: 248px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    border: 1.5px solid var(--line-strong);
+    transition: background 180ms ease;
+    overflow: hidden;
+    gap: 16px;
+  }
+
+  .stage-top-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .logo-stage[data-surface="chalk"] { background: var(--chalk); color: var(--ink); }
+  .logo-stage[data-surface="cobalt"] { background: var(--cobalt); color: #FFFFFF; border-color: var(--cobalt); }
+  .logo-stage[data-surface="ink"] { background: var(--ink); color: var(--chalk); border-color: var(--ink); }
+  .logo-stage[data-surface="yellow"] { background: var(--yellow); color: var(--ink); border-color: var(--ink); }
+
+  .stage-badge {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 6px;
+    background: rgba(18, 19, 22, 0.08);
+    color: inherit;
+  }
+
+  .logo-stage[data-surface="cobalt"] .stage-badge,
+  .logo-stage[data-surface="ink"] .stage-badge {
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .rec-chip {
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--red);
+    color: #FFFFFF;
+  }
+
+  .logo-stage-svg {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-stage-svg svg,
+  .concept-thumb svg,
+  #decalLogo svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  #decalLogo svg { width: 100%; }
+
+  .logo-stage-caption {
+    margin-top: 14px;
+    font-size: 13.5px;
+    opacity: 0.85;
+    text-align: center;
+    max-width: 520px;
+    line-height: 1.5;
+  }
+
+  .concept-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .concept-card {
+    appearance: none;
+    text-align: left;
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 15px;
+    padding: 13px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    transition: border-color 140ms ease, box-shadow 140ms ease;
+    color: var(--ink);
+  }
+
+  .concept-card:hover { border-color: var(--cobalt); }
+
+  .concept-card.selected {
+    border-color: var(--cobalt);
+    box-shadow: 0 0 0 1.5px var(--cobalt);
+  }
+
+  .concept-thumb {
+    height: 70px;
+    border-radius: 10px;
+    background: var(--chalk);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+  }
+
+  .concept-name-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .concept-name {
+    font-size: 14.5px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .concept-pick {
+    font-size: 10.5px;
+    font-weight: 800;
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+
+  .concept-desc {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+
+  .context-strip {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .dock-preview {
+    background: linear-gradient(155deg, #DCE4F5 0%, #EFECE3 100%);
+    border-radius: 15px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+  }
+
+  .dock-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #363B48;
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .ios-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    text-align: center;
+  }
+
+  .ios-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .ios-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 13.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 12px rgba(18, 19, 22, 0.14);
+    font-weight: 800;
+    overflow: hidden;
+  }
+
+  .ios-icon.peer-green { background: #143326; color: #A6FF3B; font-size: 14px; }
+  .ios-icon.peer-orange { background: #FF6B00; color: #FFFFFF; font-size: 14px; }
+  .ios-icon.peer-teal { background: #00615F; color: #F7F5F0; font-size: 12.5px; }
+  .ios-icon.scool-hero {
+    transform: scale(1.06);
+    box-shadow: 0 7px 18px rgba(23, 56, 230, 0.34);
+  }
+
+  .ios-name {
+    font-size: 11px;
+    font-weight: 700;
+    color: #252830;
+  }
+
+  .sticker-preview {
+    background: #181C24;
+    border-radius: 15px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .sticker-sheen {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(255,255,255,0.09) 0%, transparent 45%);
+    pointer-events: none;
+  }
+
+  .door-decal {
+    background: var(--yellow);
+    color: var(--ink);
+    border-radius: 12px;
+    padding: 11px 13px;
+    width: 176px;
+    flex-shrink: 0;
+    border: 2px solid var(--ink);
+    box-shadow: 4px 4px 0 var(--cobalt);
+    transform: rotate(-1.5deg);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .decal-top {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cobalt);
+    margin-bottom: 5px;
+  }
+
+  .decal-sub {
+    font-size: 10px;
+    font-weight: 800;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1.5px dashed rgba(18, 19, 22, 0.28);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .sticker-meta {
+    position: relative;
+    z-index: 1;
+    color: #F2F4F8;
+  }
+
+  .sticker-meta h3 {
+    margin: 0 0 6px;
+    font-size: 14.5px;
+    font-weight: 800;
+  }
+
+  .sticker-meta p {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #A4ACBC;
+  }
+
+  /* ===================== SECTION 2: BRAND SYSTEM ===================== */
+  .ratio-bar {
+    display: flex;
+    height: 26px;
+    border-radius: 9px;
+    overflow: hidden;
+    border: 1.5px solid var(--line-strong);
+    margin-bottom: 14px;
+  }
+
+  .swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .swatch {
+    appearance: none;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    border-radius: 13px;
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 140ms ease, border-color 140ms ease;
+    color: var(--ink);
+  }
+
+  .swatch:hover { transform: translateY(-2px); border-color: var(--cobalt); }
+
+  .swatch-chip {
+    height: 64px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 800;
+  }
+
+  .swatch-info { padding: 10px; }
+
+  .swatch-name {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 2px;
+  }
+
+  .swatch-role {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    line-height: 1.35;
+  }
+
+  .copy-toast {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cobalt);
+    min-height: 18px;
+  }
+
+  .brand-split {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .card-light {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .spec-row {
+    padding-bottom: 13px;
+    margin-bottom: 13px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .spec-row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
+
+  .spec-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--ink-muted);
+    margin-bottom: 6px;
+  }
+
+  .voice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .voice-pair {
+    background: var(--chalk);
+    border-radius: 11px;
+    padding: 11px 13px;
+    border: 1px solid var(--line);
+  }
+
+  .voice-bad {
+    font-size: 12px;
+    color: var(--ink-muted);
+    text-decoration: line-through;
+    margin-bottom: 3px;
+  }
+
+  .voice-good {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .flyer-strip {
+    margin-top: 16px;
+    background: var(--cobalt);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 20px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .flyer-headline {
+    font-size: clamp(19px, 3vw, 24px);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .flyer-hl {
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 1px 7px;
+    border-radius: 5px;
+    display: inline-block;
+    transform: rotate(-1deg);
+  }
+
+  .flyer-tear {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tear-tab {
+    background: var(--chalk);
+    color: var(--ink);
+    border-radius: 7px;
+    padding: 7px 10px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 800;
+    text-align: center;
+    border-top: 2px dashed var(--cobalt);
+  }
+
+  /* ===================== SECTION 3: INTERACTIVE APP MOCKUPS ===================== */
+  .mobile-screen-pills {
+    display: none;
+    gap: 6px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .mobile-screen-pills::-webkit-scrollbar { display: none; }
+
+  .m-pill {
+    appearance: none;
+    border: 1.5px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.06);
+    color: #D2D6E0;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 9px 13px;
+    border-radius: 999px;
+    white-space: nowrap;
+    cursor: pointer;
+    min-height: 40px;
+  }
+
+  .m-pill.active {
+    background: var(--yellow);
+    border-color: var(--yellow);
+    color: var(--ink);
+  }
+
+  .mockup-layout {
+    display: grid;
+    grid-template-columns: 352px 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+
+  .phone-frame {
+    width: 100%;
+    max-width: 352px;
+    background: #1C1E24;
+    border-radius: 44px;
+    padding: 11px;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5), inset 0 0 0 1.5px rgba(255, 255, 255, 0.16);
+    margin: 0 auto;
+  }
+
+  .phone-screen {
+    background: var(--chalk);
+    color: var(--ink);
+    border-radius: 34px;
+    overflow: hidden;
+    height: 648px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+  .phone-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 22px 7px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink);
+    flex-shrink: 0;
+  }
+
+  .dynamic-island {
+    width: 86px;
+    height: 22px;
+    background: #111214;
+    border-radius: 999px;
+  }
+
+  .phone-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 4px 14px 14px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .phone-body::-webkit-scrollbar { display: none; }
+
+  .phone-view { display: none; }
+  .phone-view.active { display: block; }
+
+  .campus-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .campus-loc {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13.5px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .loc-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--cobalt);
+    box-shadow: 0 0 0 3px rgba(23, 56, 230, 0.18);
+  }
+
+  .lunch-tag {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 800;
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 4px 8px;
+    border-radius: 6px;
+  }
+
+  .filter-strip {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 11px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .filter-strip::-webkit-scrollbar { display: none; }
+
+  .f-chip {
+    appearance: none;
+    border: 1.5px solid rgba(18, 19, 22, 0.13);
+    background: #FFFFFF;
+    color: var(--ink);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 32px;
+  }
+
+  .f-chip.active {
+    background: var(--cobalt);
+    border-color: var(--cobalt);
+    color: #FFFFFF;
+  }
+
+  .deal-card {
+    background: #FFFFFF;
+    border: 1.5px solid rgba(18, 19, 22, 0.09);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 11px;
+    box-shadow: 0 2px 6px rgba(18, 19, 22, 0.04);
+  }
+
+  .deal-img-wrap {
+    position: relative;
+    height: 116px;
+    overflow: hidden;
+    background: #DDD9CE;
+  }
+
+  .deal-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .deal-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: var(--yellow);
+    color: var(--ink);
+    font-size: 10.5px;
+    font-weight: 900;
+    padding: 4px 8px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+  }
+
+  .deal-badge.hot {
+    background: var(--red);
+    color: #FFFFFF;
+  }
+
+  .walk-pill {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(18, 19, 22, 0.85);
+    color: #FFFFFF;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 6px;
+  }
+
+  .deal-body { padding: 10px 12px 12px; }
+
+  .deal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .deal-shop {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .deal-price {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cobalt);
+    white-space: nowrap;
+  }
+
+  .deal-price s {
+    color: #93959D;
+    font-weight: 500;
+    margin-right: 4px;
+    font-size: 10.5px;
+  }
+
+  .deal-meta {
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    margin: 3px 0 9px;
+  }
+
+  .deal-actions { display: flex; gap: 7px; }
+
+  .btn-grab {
+    flex: 1;
+    appearance: none;
+    border: none;
+    background: var(--cobalt);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 9px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    min-height: 36px;
+  }
+
+  .btn-ping {
+    appearance: none;
+    border: 1.5px solid rgba(18, 19, 22, 0.14);
+    background: var(--chalk);
+    color: var(--ink);
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 9px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 36px;
+  }
+
+  .ping-drawer {
+    display: none;
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 66px;
+    background: var(--ink);
+    color: #FFFFFF;
+    border-radius: 14px;
+    padding: 13px;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.36);
+    z-index: 10;
+  }
+
+  .ping-drawer.open { display: block; }
+
+  .ping-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    gap: 8px;
+  }
+
+  .ping-close {
+    appearance: none;
+    border: none;
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    cursor: pointer;
+  }
+
+  .crew-row { display: flex; gap: 6px; }
+
+  .crew-chip {
+    flex: 1;
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    border-radius: 9px;
+    padding: 8px 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .crew-chip.sent {
+    background: var(--yellow);
+    color: var(--ink);
+    border-color: var(--yellow);
+  }
+
+  /* Counter Pass */
+  .pass-stub {
+    background: #FFFFFF;
+    border-radius: 18px;
+    border: 2px solid var(--ink);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .pass-stub-top {
+    background: var(--cobalt);
+    color: #FFFFFF;
+    padding: 16px 15px 14px;
+  }
+
+  .pass-kicker {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    opacity: 0.9;
+    margin-bottom: 6px;
+  }
+
+  .pass-deal-big {
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin: 0 0 5px;
+  }
+
+  .pass-shop-sub { font-size: 12px; opacity: 0.9; }
+
+  .perforation {
+    height: 18px;
+    background: #FFFFFF;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+  }
+
+  .perforation::before,
+  .perforation::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    background: var(--chalk);
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    transform: translateY(-50%);
+  }
+
+  .perforation::before { left: -11px; }
+  .perforation::after { right: -11px; }
+
+  .perf-line {
+    width: 100%;
+    border-top: 2px dashed rgba(18, 19, 22, 0.22);
+  }
+
+  .pass-stub-bottom {
+    padding: 13px 15px 15px;
+    position: relative;
+  }
+
+  .cashier-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 13px;
+  }
+
+  .cashier-cell {
+    background: var(--chalk);
+    border-radius: 10px;
+    padding: 9px 10px;
+  }
+
+  .cashier-lbl {
+    font-size: 9.5px;
+    font-weight: 800;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .cashier-val {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 2px;
+  }
+
+  .stamp-btn {
+    width: 100%;
+    appearance: none;
+    border: 2px solid var(--ink);
+    background: var(--yellow);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 900;
+    padding: 13px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 3px 0 var(--ink);
+    transition: transform 120ms ease, box-shadow 120ms ease;
+    min-height: 46px;
+  }
+
+  .stamp-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--ink);
+  }
+
+  .stamp-btn.redeemed {
+    background: var(--red);
+    color: #FFFFFF;
+    border-color: var(--red);
+    box-shadow: none;
+  }
+
+  .rubber-stamp {
+    display: none;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    border: 3px solid var(--red);
+    color: var(--red);
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 800;
+    transform: rotate(-8deg);
+    letter-spacing: 0.04em;
+    pointer-events: none;
+  }
+
+  .rubber-stamp.visible {
+    display: block;
+    animation: slam 180ms cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  }
+
+  @keyframes slam {
+    from { transform: rotate(-14deg) scale(1.45); opacity: 0; }
+    to { transform: rotate(-8deg) scale(1); opacity: 1; }
+  }
+
+  .pass-helper {
+    margin-top: 11px;
+    background: #FFFFFF;
+    border: 1.5px solid rgba(18, 19, 22, 0.09);
+    border-radius: 12px;
+    padding: 11px 12px;
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+
+  .soldout-box {
+    display: none;
+    background: var(--red-soft);
+    border: 1.5px solid var(--red);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+  }
+
+  .soldout-box.visible { display: block; }
+
+  .soldout-title {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+
+  .soldout-copy {
+    font-size: 11.5px;
+    line-height: 1.4;
+    margin: 0 0 9px;
+  }
+
+  .soldout-cta {
+    appearance: none;
+    border: none;
+    background: var(--ink);
+    color: #FFFFFF;
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 8px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  /* Student ID */
+  .id-card {
+    background: var(--cobalt);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 12px;
+  }
+
+  .id-stripe {
+    position: absolute;
+    top: 0;
+    right: 18px;
+    width: 36px;
+    height: 100%;
+    background: var(--yellow);
+    opacity: 0.94;
+  }
+
+  .id-verified {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 3px 7px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+
+  .id-name { font-size: 18px; font-weight: 900; letter-spacing: -0.02em; }
+  .id-uni { font-size: 12px; opacity: 0.9; margin-top: 2px; }
+
+  .receipt {
+    background: #FFFFFF;
+    border: 1.5px dashed rgba(18, 19, 22, 0.24);
+    border-radius: 12px;
+    padding: 14px;
+    font-family: var(--font-mono);
+  }
+
+  .receipt-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: var(--ink-muted);
+    padding-bottom: 8px;
+    border-bottom: 1px dashed rgba(18, 19, 22, 0.18);
+    margin-bottom: 9px;
+  }
+
+  .receipt-total {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    color: var(--cobalt);
+    line-height: 1.05;
+  }
+
+  .receipt-sub {
+    font-family: var(--font-display);
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin: 4px 0 11px;
+  }
+
+  .receipt-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    padding: 5px 0;
+    border-bottom: 1px dotted rgba(18, 19, 22, 0.14);
+  }
+
+  .receipt-line:last-child { border-bottom: none; }
+
+  .phone-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #FFFFFF;
+    border-top: 1px solid rgba(18, 19, 22, 0.1);
+    padding: 8px 10px 11px;
+    flex-shrink: 0;
+  }
+
+  .pnav-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: #777A84;
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    padding: 4px 0;
+  }
+
+  .pnav-btn.active { color: var(--cobalt); }
+
+  /* UX Walkthrough Column */
+  .ux-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .screen-switcher {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .screen-btn {
+    appearance: none;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 15px 16px;
+    cursor: pointer;
+    color: #FFFFFF;
+    transition: border-color 140ms ease, background 140ms ease;
+  }
+
+  .screen-btn:hover { border-color: rgba(255, 255, 255, 0.34); }
+
+  .screen-btn.active {
+    border-color: var(--yellow);
+    background: rgba(255, 212, 38, 0.08);
+  }
+
+  .screen-btn-title {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .screen-tag {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 800;
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 3px 7px;
+    border-radius: 5px;
+  }
+
+  .screen-btn-desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #B4B9C6;
+  }
+
+  .ux-callout {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+
+  .ux-callout h3 {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    font-weight: 800;
+    color: #FFFFFF;
+  }
+
+  .ux-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #B4B9C6;
+  }
+
+  .ux-list li { margin-bottom: 5px; }
+  .ux-list strong { color: #FFFFFF; }
+
+  .state-toggle-btn {
+    width: 100%;
+    appearance: none;
+    border: 1.5px dashed rgba(255, 255, 255, 0.28);
+    background: transparent;
+    color: #F2F4F8;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    min-height: 46px;
+  }
+
+  .state-toggle-btn:hover {
+    border-color: var(--red);
+    color: #FF8E80;
+  }
+
+  /* ===================== SECTION 4: NAME CHECK ===================== */
+  .name-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .name-card {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 15px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .name-card.featured {
+    border-color: var(--cobalt);
+    box-shadow: 0 0 0 1px var(--cobalt);
+  }
+
+  .name-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .name-word {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+  }
+
+  .name-tag {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: var(--chalk-2);
+    color: var(--ink);
+  }
+
+  .name-tag.pick {
+    background: var(--yellow);
+    color: var(--ink);
+  }
+
+  .meter-row {
+    display: grid;
+    grid-template-columns: 112px 1fr 34px;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-soft);
+  }
+
+  .meter-track {
+    height: 7px;
+    border-radius: 999px;
+    background: var(--chalk-2);
+    overflow: hidden;
+  }
+
+  .meter-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--cobalt);
+  }
+
+  .meter-fill.warn { background: var(--red); }
+  .meter-fill.hi { background: var(--green); }
+
+  .name-verdict {
+    margin: 2px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+
+  .verdict-banner {
+    margin-top: 14px;
+    background: var(--surface);
+    border: 1.5px solid var(--ink);
+    border-radius: 15px;
+    padding: 18px 20px;
+  }
+
+  .verdict-banner h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 900;
+  }
+
+  .verdict-banner p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+
+  /* ===================== FOOTER ===================== */
+  .site-footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0 calc(28px + env(safe-area-inset-bottom));
+    font-size: 12.5px;
+    color: var(--ink-muted);
+  }
+
+  .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  /* ===================== MOBILE RESPONSIVE ===================== */
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-ticket { transform: none; }
+    .concept-grid { grid-template-columns: 1fr; }
+    .context-strip { grid-template-columns: 1fr; }
+    .swatch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .swatch:last-child { grid-column: span 2; }
+    .brand-split { grid-template-columns: 1fr; }
+    .mockup-layout { grid-template-columns: 1fr; gap: 20px; }
+    .mobile-screen-pills { display: flex; }
+    .name-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 0 16px; }
+    .hero { padding: 28px 0 34px; }
+    .section { padding: 38px 0; }
+    .nav-brand span { display: none; }
+    .nav-link { padding: 7px 10px; font-size: 12.5px; }
+    .logo-stage { padding: 14px 14px 20px; min-height: 214px; }
+    .sticker-preview { flex-direction: column; align-items: flex-start; }
+    .door-decal { width: 100%; max-width: 220px; }
+    .phone-frame { border-radius: 36px; padding: 9px; }
+    .phone-screen { border-radius: 28px; height: 616px; }
+    .ios-icon { width: 50px; height: 50px; border-radius: 12px; }
+    .meter-row { grid-template-columns: 100px 1fr 30px; font-size: 11.5px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="#top" aria-label="sCOOLtaste home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#1738E6"/>
+          <g transform="rotate(-6 16 16)">
+            <path d="M5 10.5C5 9.67 5.67 9 6.5 9H25.5C26.33 9 27 9.67 27 10.5V13.6C25.7 13.85 24.75 14.82 24.75 16C24.75 17.18 25.7 18.15 27 18.4V21.5C27 22.33 26.33 23 25.5 23H6.5C5.67 23 5 22.33 5 21.5V18.4C6.3 18.15 7.25 17.18 7.25 16C7.25 14.82 6.3 13.85 5 13.6V10.5Z" fill="#FFD426"/>
+            <text x="16" y="19.2" text-anchor="middle" fill="#121316" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="10.5" letter-spacing="-0.6">sC</text>
+          </g>
+        </svg>
+        <span>sCOOLtaste</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a class="nav-link active" href="#logos">Logos</a>
+        <a class="nav-link" href="#brand">Brand</a>
+        <a class="nav-link" href="#app">App</a>
+        <a class="nav-link" href="#naming">Naming</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-logo" id="heroWordmark"></div>
+        <h1>A daylight food pass built for the 12:18 lecture rush.</h1>
+        <p class="hero-lead">Three logo directions, a campus-native color and voice system, and a clickable phone prototype designed for €5 lunches and loud counters.</p>
+        <div class="hero-actions">
+          <a class="btn-primary-yellow" href="#app">Try live app mockup</a>
+          <a class="btn-ghost-white" href="#logos">Compare 3 logos</a>
+        </div>
+      </div>
+
+      <div class="hero-ticket" aria-label="Concept summary">
+        <div class="hero-ticket-top">
+          <span>BRAND DIRECTION</span>
+          <span>CAMPUS PASS 01</span>
+        </div>
+        <div class="hero-ticket-body">
+          <div class="hero-ticket-row">
+            <span class="hero-ticket-k">PALETTE</span>
+            <span class="hero-ticket-v">Cobalt · Stabilo · Chalk</span>
+          </div>
+          <div class="hero-ticket-row">
+            <span class="hero-ticket-k">LOGO ANCHOR</span>
+            <span class="hero-ticket-v">Perforated COOL stub</span>
+          </div>
+          <div class="hero-ticket-row">
+            <span class="hero-ticket-k">APP CORE</span>
+            <span class="hero-ticket-v">Walk time + 4s stamp</span>
+          </div>
+          <div class="hero-ticket-row">
+            <span class="hero-ticket-k">2-FOR-1 FIX</span>
+            <span class="hero-ticket-v">One-tap Split +1 ping</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: LOGOS -->
+  <section id="logos" class="section">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <h2 class="sec-title">Three distinct logo directions</h2>
+          <p class="sec-desc">Tap a direction below, switch campus surfaces, or download the current SVG.</p>
+        </div>
+      </div>
+
+      <div class="stage-controls">
+        <div class="pill-row" aria-label="Preview surface">
+          <button class="pill-btn active" data-surface="chalk">Chalk</button>
+          <button class="pill-btn" data-surface="cobalt">Cobalt</button>
+          <button class="pill-btn" data-surface="ink">Ink</button>
+          <button class="pill-btn" data-surface="yellow">Highlighter</button>
+        </div>
+        <button id="downloadSvgBtn" class="dl-btn" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Download SVG</span>
+        </button>
+      </div>
+
+      <div id="logoStage" class="logo-stage" data-surface="chalk">
+        <div class="stage-top-bar">
+          <span id="stageBadge" class="stage-badge">Concept A · Highlighted Stub</span>
+          <span id="recChip" class="rec-chip">Recommended</span>
+        </div>
+        <div id="stageSvg" class="logo-stage-svg"></div>
+        <div id="stageCaption" class="logo-stage-caption"></div>
+      </div>
+
+      <div class="concept-grid">
+        <button class="concept-card selected" data-concept="stub" type="button">
+          <div class="concept-thumb" id="thumb-stub"></div>
+          <div class="concept-name-row">
+            <span class="concept-name">Highlighted Stub</span>
+            <span class="concept-pick">Top pick</span>
+          </div>
+          <p class="concept-desc">Turns the capital COOL into a perforated yellow coupon stub so the spelling reads as a visual mechanic, not a pun.</p>
+        </button>
+
+        <button class="concept-card" data-concept="transit" type="button">
+          <div class="concept-thumb" id="thumb-transit"></div>
+          <div class="concept-name-row">
+            <span class="concept-name">Transit Pass Stamp</span>
+          </div>
+          <p class="concept-desc">Swiss campus-pass geometry: a punched SC monogram modelled on European student transit cards. Zero tilt, pure utility.</p>
+        </button>
+
+        <button class="concept-card" data-concept="seal" type="button">
+          <div class="concept-thumb" id="thumb-seal"></div>
+          <div class="concept-name-row">
+            <span class="concept-name">Canteen Sticker Seal</span>
+          </div>
+          <p class="concept-desc">Loud ticket-notched counter stamp built for kebab shop doors, laptop lids, and campus flyer walls.</p>
+        </button>
+      </div>
+
+      <div class="context-strip">
+        <div class="dock-preview">
+          <div class="dock-label">
+            <span>Home screen contrast vs. food apps</span>
+            <span style="font-family:var(--font-mono); color:var(--cobalt);">Cobalt wins the dock</span>
+          </div>
+          <div class="ios-row">
+            <div class="ios-app">
+              <div class="ios-icon peer-green">neo</div>
+              <span class="ios-name">NeoTaste</span>
+            </div>
+            <div class="ios-app">
+              <div class="ios-icon peer-orange">lief</div>
+              <span class="ios-name">Lieferando</span>
+            </div>
+            <div class="ios-app">
+              <div class="ios-icon peer-teal">TGTG</div>
+              <span class="ios-name">TooGood</span>
+            </div>
+            <div class="ios-app">
+              <div id="heroAppIcon" class="ios-icon scool-hero"></div>
+              <span class="ios-name" style="color:var(--cobalt);">sCOOLtaste</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sticker-preview">
+          <div class="sticker-sheen"></div>
+          <div class="door-decal">
+            <div class="decal-top">Partner Counter</div>
+            <div id="decalLogo"></div>
+            <div class="decal-sub">
+              <span>2-FOR-1</span>
+              <span>TAP PASS</span>
+            </div>
+          </div>
+          <div class="sticker-meta">
+            <h3>Shop window decal</h3>
+            <p>Restaurants stick this beside the register. High-contrast yellow on glass reads from across the street.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: BRAND SYSTEM -->
+  <section id="brand" class="section section-border">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <h2 class="sec-title">Campus brand system</h2>
+          <p class="sec-desc">Built from real student artifacts: exam ballpoint blue, Stabilo yellow, chalk paper, and cashier stamp red. Tap any swatch to copy its hex.</p>
+        </div>
+        <div id="copyToast" class="copy-toast" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="ratio-bar" title="52% Chalk, 26% Cobalt, 12% Highlighter, 6% Ink, 4% Stamp Red">
+        <div style="width:52%; background:#F7F5F0;"></div>
+        <div style="width:26%; background:#1738E6;"></div>
+        <div style="width:12%; background:#FFD426;"></div>
+        <div style="width:6%; background:#121316;"></div>
+        <div style="width:4%; background:#E8412C;"></div>
+      </div>
+
+      <div class="swatch-grid">
+        <button class="swatch" data-hex="#F7F5F0" type="button">
+          <div class="swatch-chip" style="background:#F7F5F0; color:#121316;"><span>52%</span><span>#F7F5F0</span></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Exam Chalk</div>
+            <div class="swatch-role">Daylight app canvas & receipt base</div>
+          </div>
+        </button>
+
+        <button class="swatch" data-hex="#1738E6" type="button">
+          <div class="swatch-chip" style="background:#1738E6; color:#FFFFFF;"><span>26%</span><span>#1738E6</span></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Ballpoint Cobalt</div>
+            <div class="swatch-role">Primary brand, icon, student ID & CTAs</div>
+          </div>
+        </button>
+
+        <button class="swatch" data-hex="#FFD426" type="button">
+          <div class="swatch-chip" style="background:#FFD426; color:#121316;"><span>12%</span><span>#FFD426</span></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Stabilo Yolk</div>
+            <div class="swatch-role">Deal badges, COOL stub, door decals</div>
+          </div>
+        </button>
+
+        <button class="swatch" data-hex="#121316" type="button">
+          <div class="swatch-chip" style="background:#121316; color:#F7F5F0;"><span>6%</span><span>#121316</span></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Carbon Ink</div>
+            <div class="swatch-role">Copy, borders, cashier contrast</div>
+          </div>
+        </button>
+
+        <button class="swatch" data-hex="#E8412C" type="button">
+          <div class="swatch-chip" style="background:#E8412C; color:#FFFFFF;"><span>4%</span><span>#E8412C</span></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Stamp Red</div>
+            <div class="swatch-role">Redeemed stamp, low-stock & urgency</div>
+          </div>
+        </button>
+      </div>
+
+      <div class="brand-split">
+        <div class="card-light">
+          <div class="spec-row">
+            <div class="spec-meta"><span>DISPLAY / ARCHIVO 900</span><span>-0.03em</span></div>
+            <div style="font-size:clamp(22px, 3vw, 26px); font-weight:900; letter-spacing:-0.03em; line-height:1.12;">
+              Two bowls of ramen for €9.50.
+            </div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-meta"><span>RECEIPT MONO / JETBRAINS MONO</span><span>TABULAR-NUMS</span></div>
+            <div style="font-family:var(--font-mono); font-size:15px; font-weight:800; color:var(--cobalt); font-variant-numeric:tabular-nums;">
+              3 MIN WALK · €4.50 · CODE #4821
+            </div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-meta"><span>WORDMARK GRAMMAR</span><span>ALWAYS ONE WORD</span></div>
+            <div style="font-size:13.5px; line-height:1.5; color:var(--ink-soft);">
+              Write <strong>sCOOLtaste</strong> with no space. On stickers and hero copy, frame <span style="background:var(--yellow); padding:1px 5px; border-radius:4px; font-weight:900; color:var(--ink);">COOL</span> inside the yellow ticket block so it reads as a deliberate stamp.
+            </div>
+          </div>
+        </div>
+
+        <div class="card-light">
+          <h3 style="margin:0 0 12px; font-size:15.5px; font-weight:900; letter-spacing:-0.02em;">Brand voice: cut the corporate pep</h3>
+          <div class="voice-list">
+            <div class="voice-pair">
+              <div class="voice-bad">Unlock delicious student dining experiences!</div>
+              <div class="voice-good">Eat real food between lectures for €5.</div>
+            </div>
+            <div class="voice-pair">
+              <div class="voice-bad">Invite friends to earn exclusive rewards.</div>
+              <div class="voice-good">Need a +1 for 2-for-1? Ping someone in class.</div>
+            </div>
+            <div class="voice-pair">
+              <div class="voice-bad">No coupons available in your area right now.</div>
+              <div class="voice-good">Lunch passes sold out here. 3 spots open 4 min north.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flyer-strip">
+        <div>
+          <div style="font-family:var(--font-mono); font-size:10.5px; font-weight:700; opacity:0.82; margin-bottom:5px;">LECTURE HALL BULLETIN POSTER</div>
+          <p class="flyer-headline">Skip the €6 soggy pretzel. <span class="flyer-hl">2-for-1 ramen</span> 3 min away.</p>
+        </div>
+        <div class="flyer-tear">
+          <div class="tear-tab">TU WIEN<br/>PASS</div>
+          <div class="tear-tab">UNI WIEN<br/>PASS</div>
+          <div class="tear-tab">WU<br/>PASS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: INTERACTIVE APP MOCKUPS -->
+  <section id="app" class="section section-dark">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <h2 class="sec-title">Interactive app prototype</h2>
+          <p class="sec-desc">Tap straight inside the phone: filter deals, ping a classmate for 2-for-1, or stamp the counter pass.</p>
+        </div>
+      </div>
+
+      <div class="mobile-screen-pills" aria-label="Jump to app screen">
+        <button class="m-pill active" data-screen="feed" type="button">1. Live Feed</button>
+        <button class="m-pill" data-screen="pass" type="button">2. Counter Pass</button>
+        <button class="m-pill" data-screen="id" type="button">3. Student ID</button>
+      </div>
+
+      <div class="mockup-layout">
+        <!-- Phone -->
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="phone-status">
+              <span>12:18</span>
+              <div class="dynamic-island"></div>
+              <span style="font-family:var(--font-mono); font-size:10px;">5G · 84%</span>
+            </div>
+
+            <div class="phone-body">
+              <!-- SCREEN 1: FEED -->
+              <div id="scr-feed" class="phone-view active">
+                <div class="campus-bar">
+                  <div class="campus-loc">
+                    <span class="loc-dot"></span>
+                    <span>TU Wien · Freihaus</span>
+                  </div>
+                  <span class="lunch-tag">12:18 RUSH</span>
+                </div>
+
+                <div class="filter-strip">
+                  <button class="f-chip active" data-filter="all" type="button">All nearby</button>
+                  <button class="f-chip" data-filter="fast" type="button">≤ 4 min</button>
+                  <button class="f-chip" data-filter="2for1" type="button">2-for-1</button>
+                  <button class="f-chip" data-filter="cheap" type="button">Under €6</button>
+                </div>
+
+                <div>
+                  <div class="deal-card" data-tags="all fast 2for1">
+                    <div class="deal-img-wrap">
+                      <img src="assets/ramen.jpg" alt="Spicy tonkotsu ramen bowl" loading="lazy" />
+                      <span class="deal-badge">2-FOR-1 RAMEN</span>
+                      <span class="walk-pill">3 min walk</span>
+                    </div>
+                    <div class="deal-body">
+                      <div class="deal-top">
+                        <span class="deal-shop">Koji Noodle Counter</span>
+                        <span class="deal-price"><s>€14.50</s>€7.25 ea</span>
+                      </div>
+                      <div class="deal-meta">14 passes left today · Valid until 15:00</div>
+                      <div class="deal-actions">
+                        <button class="btn-grab" data-open-pass="ramen" type="button">Open pass</button>
+                        <button class="btn-ping" data-ping="Koji Noodle Counter" type="button">Split +1</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="deal-card" data-tags="all fast cheap">
+                    <div class="deal-img-wrap">
+                      <img src="assets/doener.jpg" alt="Crispy flatbread kebab" loading="lazy" />
+                      <span class="deal-badge hot">€4.50 STUDENT DÖNER</span>
+                      <span class="walk-pill">2 min walk</span>
+                    </div>
+                    <div class="deal-body">
+                      <div class="deal-top">
+                        <span class="deal-shop">Ferhat Corner Grill</span>
+                        <span class="deal-price"><s>€7.40</s>€4.50</span>
+                      </div>
+                      <div class="deal-meta">6 passes left today · Solo or group</div>
+                      <div class="deal-actions">
+                        <button class="btn-grab" data-open-pass="doener" type="button">Open pass</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="deal-card" data-tags="all 2for1">
+                    <div class="deal-img-wrap">
+                      <img src="assets/smashburger.jpg" alt="Double smash burger and fries" loading="lazy" />
+                      <span class="deal-badge">2-FOR-1 SMASH + FRIES</span>
+                      <span class="walk-pill">6 min walk</span>
+                    </div>
+                    <div class="deal-body">
+                      <div class="deal-top">
+                        <span class="deal-shop">Presshouse Burger</span>
+                        <span class="deal-price"><s>€13.90</s>€6.95 ea</span>
+                      </div>
+                      <div class="deal-meta">Open until 23:00 · Library cram favorite</div>
+                      <div class="deal-actions">
+                        <button class="btn-grab" data-open-pass="burger" type="button">Open pass</button>
+                        <button class="btn-ping" data-ping="Presshouse Burger" type="button">Split +1</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SCREEN 2: COUNTER PASS -->
+              <div id="scr-pass" class="phone-view">
+                <div class="pass-stub">
+                  <div class="pass-stub-top">
+                    <div class="pass-kicker">
+                      <span>sCOOLtaste PASS</span>
+                      <span id="passDist">3 MIN WALK</span>
+                    </div>
+                    <h3 id="passDealTitle" class="pass-deal-big">2-for-1 Spicy Tonkotsu</h3>
+                    <div id="passShopName" class="pass-shop-sub">Koji Noodle Counter · Wiedner Hauptstr.</div>
+                  </div>
+
+                  <div class="perforation"><div class="perf-line"></div></div>
+
+                  <div class="pass-stub-bottom">
+                    <div id="rubberStamp" class="rubber-stamp">STAMPED · 12:19</div>
+
+                    <div class="cashier-grid">
+                      <div class="cashier-cell">
+                        <div class="cashier-lbl">Cashier code</div>
+                        <div id="cashierCode" class="cashier-val">#4821</div>
+                      </div>
+                      <div class="cashier-cell">
+                        <div class="cashier-lbl">Live timer</div>
+                        <div id="liveTimer" class="cashier-val">READY</div>
+                      </div>
+                    </div>
+
+                    <button id="stampBtn" class="stamp-btn" type="button">Stamp at counter (show cashier)</button>
+                  </div>
+                </div>
+
+                <div class="pass-helper">
+                  <strong>How it works:</strong> Tap only when standing at the counter. The live 5-minute clock proves this isn't a screenshot.
+                </div>
+
+                <div id="soldoutBox" class="soldout-box">
+                  <div class="soldout-title">Today's 20 lunch passes just ran out</div>
+                  <p class="soldout-copy">Ferhat Corner Grill (2 min away) still has 6 student Döner passes open right now.</p>
+                  <button class="soldout-cta" id="jumpAltBtn" type="button">Switch to Ferhat (€4.50)</button>
+                </div>
+              </div>
+
+              <!-- SCREEN 3: STUDENT ID -->
+              <div id="scr-id" class="phone-view">
+                <div class="id-card">
+                  <div class="id-stripe"></div>
+                  <div class="id-verified">VERIFIED · @STUDENT.TUWIEN.AC.AT</div>
+                  <div class="id-name">Lukas M.</div>
+                  <div class="id-uni">TU Wien · Winter Term 26/27</div>
+                  <div style="margin-top:14px; font-family:var(--font-mono); font-size:10px; opacity:0.86;">
+                    PASS ID: ST-2026-9941 · ACTIVE
+                  </div>
+                </div>
+
+                <div class="receipt">
+                  <div class="receipt-head">
+                    <span>SEMESTER SAVINGS</span>
+                    <span>SAMPLE DATA</span>
+                  </div>
+                  <div class="receipt-total">€84.50</div>
+                  <div class="receipt-sub">Saved across 11 campus meals (1.4x monthly transit pass)</div>
+
+                  <div class="receipt-line">
+                    <span>Koji Noodle · 2-for-1</span>
+                    <span style="color:var(--green); font-weight:800;">-€7.25</span>
+                  </div>
+                  <div class="receipt-line">
+                    <span>Ferhat Corner · Döner</span>
+                    <span style="color:var(--green); font-weight:800;">-€2.90</span>
+                  </div>
+                  <div class="receipt-line">
+                    <span>Cafe Ritter · Free Oat Flat</span>
+                    <span style="color:var(--green); font-weight:800;">-€4.40</span>
+                  </div>
+                  <div class="receipt-line">
+                    <span>Presshouse · 2-for-1 Smash</span>
+                    <span style="color:var(--green); font-weight:800;">-€6.95</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inline Classmate Ping Drawer -->
+            <div id="pingDrawer" class="ping-drawer">
+              <div class="ping-head">
+                <span id="pingTitle">Split 2-for-1 with:</span>
+                <button class="ping-close" id="closePing" type="button">Done</button>
+              </div>
+              <div class="crew-row">
+                <button class="crew-chip" data-friend="Nina" type="button">Nina (nearby)</button>
+                <button class="crew-chip" data-friend="Tobi" type="button">Tobi (3m ago)</button>
+                <button class="crew-chip" data-friend="Link" type="button">Copy link</button>
+              </div>
+            </div>
+
+            <!-- Bottom Tab Bar -->
+            <div class="phone-nav">
+              <button class="pnav-btn active" data-screen="feed" type="button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                <span>Nearby</span>
+              </button>
+              <button class="pnav-btn" data-screen="pass" type="button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z"/><path d="M13 6v12"/></svg>
+                <span>Pass</span>
+              </button>
+              <button class="pnav-btn" data-screen="id" type="button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 10h5"/><path d="M7 14h8"/></svg>
+                <span>My ID</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- UX Walkthrough -->
+        <div class="ux-col">
+          <div class="screen-switcher">
+            <button class="screen-btn active" data-screen="feed" type="button">
+              <div class="screen-btn-title">
+                <span>1. Between-Lectures Feed</span>
+                <span class="screen-tag">TRY FILTERS</span>
+              </div>
+              <p class="screen-btn-desc">Sorted by walk minutes from your campus building, not algorithm hype. Includes one-tap "Split +1" for 2-for-1 deals.</p>
+            </button>
+
+            <button class="screen-btn" data-screen="pass" type="button">
+              <div class="screen-btn-title">
+                <span>2. 4-Second Counter Pass</span>
+                <span class="screen-tag">TAP STAMP</span>
+              </div>
+              <p class="screen-btn-desc">High-contrast daylight ticket stub built for loud kebab and ramen counters. Animated stamp + live 5-min timer prevents screenshot fraud.</p>
+            </button>
+
+            <button class="screen-btn" data-screen="id" type="button">
+              <div class="screen-btn-title">
+                <span>3. Transit-Style Student Pass</span>
+                <span class="screen-tag">RECEIPT</span>
+              </div>
+              <p class="screen-btn-desc">Verified university email card styled like a Semesterticket, plus a thermal receipt translating euro savings into student life.</p>
+            </button>
+          </div>
+
+          <div class="ux-callout">
+            <h3>What we cut on purpose (vs. NeoTaste)</h3>
+            <ul class="ux-list">
+              <li><strong>No dark-mode food wall:</strong> bright chalk wins outdoors and when handing a phone to a cashier.</li>
+              <li><strong>No 20-cuisine filter drawer:</strong> students choose by <em>walk time</em> and <em>price under €6</em>.</li>
+              <li><strong>No solo 2-for-1 dead end:</strong> "Split +1" fixes the main reason students abandon 2-for-1 coupons.</li>
+              <li><strong>No fake points currency:</strong> savings stay in real euros on a semester receipt.</li>
+            </ul>
+          </div>
+
+          <button id="toggleSoldout" class="state-toggle-btn" type="button">Simulate "Lunch passes sold out" recovery state</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: NAME PRESSURE-TEST -->
+  <section id="naming" class="section section-border">
+    <div class="wrap">
+      <div class="sec-header">
+        <div>
+          <h2 class="sec-title">Honest naming pressure-test</h2>
+          <p class="sec-desc">How sCOOLtaste compares against three distinct alternatives before you lock a domain and App Store listing.</p>
+        </div>
+      </div>
+
+      <div class="name-grid">
+        <div class="name-card featured">
+          <div class="name-head">
+            <span class="name-word">s<span style="background:var(--yellow); padding:0 5px; margin:0 2px; border-radius:5px;">COOL</span>taste</span>
+            <span class="name-tag pick">Your pick</span>
+          </div>
+          <div class="meter-row">
+            <span>Instant clarity</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:92%;"></div></div>
+            <span>9/10</span>
+          </div>
+          <div class="meter-row">
+            <span>Zero-cringe</span>
+            <div class="meter-track"><div class="meter-fill warn" style="width:58%;"></div></div>
+            <span>6/10</span>
+          </div>
+          <div class="meter-row">
+            <span>NeoTaste distance</span>
+            <div class="meter-track"><div class="meter-fill warn" style="width:40%;"></div></div>
+            <span>4/10</span>
+          </div>
+          <p class="name-verdict"><strong>Honest take:</strong> Everyone gets it in one second, but "COOL" in caps risks feeling like a teacher's pun and "-taste" sits close to NeoTaste's trademark. The Highlighted Stub logo fixes the cringe by making the styling intentional.</p>
+        </div>
+
+        <div class="name-card">
+          <div class="name-head">
+            <span class="name-word">Stub</span>
+            <span class="name-tag">Top alternative</span>
+          </div>
+          <div class="meter-row">
+            <span>Instant clarity</span>
+            <div class="meter-track"><div class="meter-fill" style="width:74%;"></div></div>
+            <span>7/10</span>
+          </div>
+          <div class="meter-row">
+            <span>Zero-cringe</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:94%;"></div></div>
+            <span>9/10</span>
+          </div>
+          <div class="meter-row">
+            <span>NeoTaste distance</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:96%;"></div></div>
+            <span>10/10</span>
+          </div>
+          <p class="name-verdict"><strong>Thesis:</strong> Physical ticket-stub metaphor. Short, effortless to say out loud ("Check Stub for lunch"), zero coupon stigma, and scales beyond food to coffee, gyms, and cinema.</p>
+        </div>
+
+        <div class="name-card">
+          <div class="name-head">
+            <span class="name-word">Canteen</span>
+            <span class="name-tag">City-as-Mensa</span>
+          </div>
+          <div class="meter-row">
+            <span>Instant clarity</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:88%;"></div></div>
+            <span>9/10</span>
+          </div>
+          <div class="meter-row">
+            <span>Zero-cringe</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:86%;"></div></div>
+            <span>9/10</span>
+          </div>
+          <div class="meter-row">
+            <span>NeoTaste distance</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:95%;"></div></div>
+            <span>10/10</span>
+          </div>
+          <p class="name-verdict"><strong>Thesis:</strong> Turns the whole neighborhood around university into your student cafeteria. Unmistakably student-native without ever saying "student" or "school."</p>
+        </div>
+
+        <div class="name-card">
+          <div class="name-head">
+            <span class="name-word">Kiosk</span>
+            <span class="name-tag">Street-food edge</span>
+          </div>
+          <div class="meter-row">
+            <span>Instant clarity</span>
+            <div class="meter-track"><div class="meter-fill" style="width:78%;"></div></div>
+            <span>8/10</span>
+          </div>
+          <div class="meter-row">
+            <span>Zero-cringe</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:90%;"></div></div>
+            <span>9/10</span>
+          </div>
+          <div class="meter-row">
+            <span>NeoTaste distance</span>
+            <div class="meter-track"><div class="meter-fill hi" style="width:95%;"></div></div>
+            <span>10/10</span>
+          </div>
+          <p class="name-verdict"><strong>Thesis:</strong> European late-night Späti and street-counter energy. Ideal if partner supply leans heavily toward Döner, ramen counters, bakeries, and grab-and-go coffee.</p>
+        </div>
+      </div>
+
+      <div class="verdict-banner">
+        <h3>Recommendation</h3>
+        <p><strong>Keep sCOOLtaste</strong> if you love the pun and commit hard to the <strong>Cobalt + Highlighted Stub</strong> identity above. The bold ticket styling earns the wink and makes it feel intentional. If you plan to scale in DACH directly alongside NeoTaste and want zero trademark friction plus effortless 20-year-old word-of-mouth, <strong>Stub</strong> or <strong>Canteen</strong> will age better on the App Store.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span><strong>sCOOLtaste</strong> · Interactive brand identity & prototype</span>
+      <span style="font-family:var(--font-mono); font-size:11px;">Illustrative campus prices & sample savings data</span>
+    </div>
+  </footer>
+
+<script>
+  /* ================= SVG LOGO LIBRARY ================= */
+  function renderLogoSVG(concept, surface, compact) {
+    const isDark = surface === 'cobalt' || surface === 'ink';
+    const ink = isDark ? '#F7F5F0' : '#121316';
+    const subInk = surface === 'cobalt' ? '#FFD426' : '#1738E6';
+    const stubBg = surface === 'yellow' ? '#1738E6' : '#FFD426';
+    const stubText = surface === 'yellow' ? '#FFFFFF' : '#121316';
+    const notchColor = surface === 'chalk' ? '#F7F5F0' : (surface === 'cobalt' ? '#1738E6' : (surface === 'ink' ? '#121316' : '#FFD426'));
+
+    if (concept === 'stub') {
+      const w = compact ? 180 : 390;
+      const h = compact ? 48 : 96;
+      return `<svg viewBox="0 0 382 96" width="${w}" height="${h}" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="64" y="64" text-anchor="end" fill="${ink}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="-2">s</text>
+        <g transform="rotate(-2.4 150 48)">
+          <rect x="68" y="16" width="164" height="62" rx="10" fill="${stubBg}" stroke="${surface === 'yellow' ? '#121316' : 'none'}" stroke-width="2.5"/>
+          <circle cx="68" cy="47" r="7.5" fill="${notchColor}"/>
+          <circle cx="232" cy="47" r="7.5" fill="${notchColor}"/>
+          <line x1="79" y1="22" x2="79" y2="72" stroke="${stubText}" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="3 3"/>
+          <line x1="221" y1="22" x2="221" y2="72" stroke="${stubText}" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="3 3"/>
+          <text x="150" y="61" text-anchor="middle" fill="${stubText}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="41" letter-spacing="-1.2">COOL</text>
+        </g>
+        <text x="237" y="64" fill="${ink}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="-2.4">taste</text>
+        <circle cx="352" cy="59" r="5" fill="#E8412C"/>
+      </svg>`;
+    }
+
+    if (concept === 'transit') {
+      const w = compact ? 180 : 390;
+      const h = compact ? 48 : 96;
+      const badgeFill = surface === 'cobalt' ? '#FFD426' : '#1738E6';
+      const badgeGlyph = surface === 'cobalt' ? '#121316' : '#FFFFFF';
+      const punch = surface === 'cobalt' ? '#1738E6' : '#FFD426';
+      return `<svg viewBox="0 0 382 96" width="${w}" height="${h}" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="16" y="18" width="60" height="60" rx="15" fill="${badgeFill}"/>
+        <path d="M56 36H38C33.5 36 30 39.2 30 43.2C30 47.2 33.5 49.5 38.5 50.2L47 51.3C51.5 51.9 54.5 54 54.5 58C54.5 62.5 50.8 65.5 45.5 65.5H31" stroke="${badgeGlyph}" stroke-width="6.5" stroke-linecap="round"/>
+        <circle cx="64" cy="30" r="7" fill="${punch}"/>
+        <text x="90" y="62" fill="${ink}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="43" letter-spacing="-1.8">s<tspan font-weight="900" fill="${subInk}">COOL</tspan>taste</text>
+        <rect x="112" y="71" width="122" height="3.5" rx="1.75" fill="${subInk}"/>
+      </svg>`;
+    }
+
+    const w = compact ? 160 : 350;
+    const h = compact ? 52 : 104;
+    const sealBg = surface === 'yellow' ? '#121316' : (surface === 'cobalt' ? '#FFD426' : '#1738E6');
+    const sealText = surface === 'cobalt' ? '#121316' : '#FFFFFF';
+    const ribbonBg = surface === 'cobalt' ? '#E8412C' : '#FFD426';
+    const ribbonText = surface === 'cobalt' ? '#FFFFFF' : '#121316';
+    return `<svg viewBox="0 0 350 104" width="${w}" height="${h}" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g transform="rotate(-1.5 175 52)">
+        <rect x="44" y="10" width="262" height="84" rx="22" fill="${sealBg}" stroke="${ink}" stroke-width="3"/>
+        <circle cx="44" cy="52" r="7" fill="${notchColor}"/>
+        <circle cx="306" cy="52" r="7" fill="${notchColor}"/>
+        <rect x="54" y="18" width="242" height="68" rx="16" fill="none" stroke="${sealText}" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <text x="175" y="54" text-anchor="middle" fill="${sealText}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="35" letter-spacing="-1">sCOOL</text>
+        <rect x="116" y="61" width="118" height="22" rx="6" fill="${ribbonBg}"/>
+        <text x="175" y="76.5" text-anchor="middle" fill="${ribbonText}" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="14.5" letter-spacing="2.2">TASTE</text>
+      </g>
+    </svg>`;
+  }
+
+  function renderAppIconSVG(concept) {
+    if (concept === 'stub') {
+      return `<svg viewBox="0 0 56 56" width="56" height="56" xmlns="http://www.w3.org/2000/svg">
+        <rect width="56" height="56" fill="#1738E6"/>
+        <g transform="rotate(-6 28 28)">
+          <path d="M8 18.5C8 17.1 9.1 16 10.5 16H45.5C46.9 16 48 17.1 48 18.5V23.8C45.8 24.2 44.2 25.9 44.2 28C44.2 30.1 45.8 31.8 48 32.2V37.5C48 38.9 46.9 40 45.5 40H10.5C9.1 40 8 38.9 8 37.5V32.2C10.2 31.8 11.8 30.1 11.8 28C11.8 25.9 10.2 24.2 8 23.8V18.5Z" fill="#FFD426"/>
+          <text x="28" y="33.5" text-anchor="middle" fill="#121316" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="18.5" letter-spacing="-1">sC</text>
+        </g>
+        <circle cx="45" cy="12" r="4" fill="#E8412C"/>
+      </svg>`;
+    }
+    if (concept === 'transit') {
+      return `<svg viewBox="0 0 56 56" width="56" height="56" xmlns="http://www.w3.org/2000/svg">
+        <rect width="56" height="56" fill="#1738E6"/>
+        <path d="M36 18H22C18 18 15 20.8 15 24.2C15 27.6 18 29.6 22.5 30.2L30 31.2C33.8 31.8 36.5 33.8 36.5 37.2C36.5 41 33.2 43.5 28.5 43.5H16" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+        <circle cx="42" cy="15" r="6" fill="#FFD426"/>
+      </svg>`;
+    }
+    return `<svg viewBox="0 0 56 56" width="56" height="56" xmlns="http://www.w3.org/2000/svg">
+      <rect width="56" height="56" fill="#FFD426"/>
+      <rect x="6" y="10" width="44" height="36" rx="10" fill="#1738E6" stroke="#121316" stroke-width="2.2"/>
+      <text x="28" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="13" letter-spacing="-0.5">sCOOL</text>
+      <rect x="14" y="33" width="28" height="9" rx="3" fill="#E8412C"/>
+      <text x="28" y="39.8" text-anchor="middle" fill="#FFFFFF" font-family="Archivo, Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="6.5" letter-spacing="0.8">TASTE</text>
+    </svg>`;
+  }
+
+  const conceptMeta = {
+    stub: {
+      badge: 'Concept A · Highlighted Stub',
+      rec: true,
+      caption: 'Frames COOL inside a perforated yellow coupon ticket with a crisp vermilion period. Reads cleanly at 24px and makes the capitalization feel engineered.'
+    },
+    transit: {
+      badge: 'Concept B · Transit Pass Stamp',
+      rec: false,
+      caption: 'Modelled on European student transit cards. Clean Swiss geometry with a punched corner dot. Ultra-credible for university partnerships, slightly less playful.'
+    },
+    seal: {
+      badge: 'Concept C · Canteen Sticker Seal',
+      rec: false,
+      caption: 'Sticker-first stacked badge built for shop doors, takeaway bags, and campus flyers. Maximum street energy; slightly busier at tiny notification sizes.'
+    }
+  };
+
+  let currentConcept = 'stub';
+  let currentSurface = 'chalk';
+
+  document.getElementById('heroWordmark').innerHTML = renderLogoSVG('stub', 'cobalt', false);
+  document.getElementById('thumb-stub').innerHTML = renderLogoSVG('stub', 'chalk', true);
+  document.getElementById('thumb-transit').innerHTML = renderLogoSVG('transit', 'chalk', true);
+  document.getElementById('thumb-seal').innerHTML = renderLogoSVG('seal', 'chalk', true);
+
+  function updateLogoStage() {
+    document.getElementById('logoStage').dataset.surface = currentSurface;
+    document.getElementById('stageBadge').textContent = conceptMeta[currentConcept].badge;
+    document.getElementById('recChip').style.display = conceptMeta[currentConcept].rec ? 'inline-block' : 'none';
+    document.getElementById('stageSvg').innerHTML = renderLogoSVG(currentConcept, currentSurface, false);
+    document.getElementById('stageCaption').textContent = conceptMeta[currentConcept].caption;
+    document.getElementById('heroAppIcon').innerHTML = renderAppIconSVG(currentConcept);
+    document.getElementById('decalLogo').innerHTML = renderLogoSVG(currentConcept, 'yellow', true);
+  }
+  updateLogoStage();
+
+  document.querySelectorAll('.pill-btn[data-surface]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.pill-btn[data-surface]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentSurface = btn.dataset.surface;
+      updateLogoStage();
+    });
+  });
+
+  document.querySelectorAll('.concept-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.concept-card').forEach(c => c.classList.remove('selected'));
+      card.classList.add('selected');
+      currentConcept = card.dataset.concept;
+      updateLogoStage();
+    });
+  });
+
+  document.getElementById('downloadSvgBtn').addEventListener('click', () => {
+    const svg = renderLogoSVG(currentConcept, currentSurface, false);
+    const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `scooltaste-${currentConcept}-${currentSurface}.svg`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 500);
+  });
+
+  /* ================= COLOR SWATCH COPY ================= */
+  document.querySelectorAll('.swatch').forEach(sw => {
+    sw.addEventListener('click', () => {
+      const hex = sw.dataset.hex;
+      if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
+      const toast = document.getElementById('copyToast');
+      toast.textContent = 'Copied ' + hex;
+      setTimeout(() => { toast.textContent = ''; }, 1800);
+    });
+  });
+
+  /* ================= PHONE PROTOTYPE ================= */
+  const deals = {
+    ramen: { title: '2-for-1 Spicy Tonkotsu', shop: 'Koji Noodle Counter · Wiedner Hauptstr.', dist: '3 MIN WALK', code: '#4821' },
+    doener: { title: '€4.50 Student Gemüse Döner', shop: 'Ferhat Corner Grill · Favoritenstr.', dist: '2 MIN WALK', code: '#1904' },
+    burger: { title: '2-for-1 Double Smash + Fries', shop: 'Presshouse Burger · Karlsplatz', dist: '6 MIN WALK', code: '#7350' }
+  };
+
+  let timerInterval = null;
+  let secondsLeft = 300;
+  let stamped = false;
+
+  function resetStamp() {
+    stamped = false;
+    clearInterval(timerInterval);
+    document.getElementById('rubberStamp').classList.remove('visible');
+    const btn = document.getElementById('stampBtn');
+    btn.classList.remove('redeemed');
+    btn.textContent = 'Stamp at counter (show cashier)';
+    const t = document.getElementById('liveTimer');
+    t.textContent = 'READY';
+    t.style.color = '#121316';
+  }
+
+  function switchPhoneScreen(screen) {
+    document.querySelectorAll('.phone-view').forEach(v => v.classList.remove('active'));
+    document.getElementById('scr-' + screen).classList.add('active');
+    document.querySelectorAll('[data-screen]').forEach(el => {
+      el.classList.toggle('active', el.dataset.screen === screen);
+    });
+    document.getElementById('pingDrawer').classList.remove('open');
+  }
+
+  document.querySelectorAll('[data-screen]').forEach(btn => {
+    btn.addEventListener('click', () => switchPhoneScreen(btn.dataset.screen));
+  });
+
+  document.querySelectorAll('.f-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.f-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const f = chip.dataset.filter;
+      document.querySelectorAll('.deal-card').forEach(card => {
+        card.style.display = card.dataset.tags.split(' ').includes(f) ? 'block' : 'none';
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-open-pass]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const d = deals[btn.dataset.openPass];
+      document.getElementById('passDealTitle').textContent = d.title;
+      document.getElementById('passShopName').textContent = d.shop;
+      document.getElementById('passDist').textContent = d.dist;
+      document.getElementById('cashierCode').textContent = d.code;
+      document.getElementById('soldoutBox').classList.remove('visible');
+      resetStamp();
+      switchPhoneScreen('pass');
+    });
+  });
+
+  document.querySelectorAll('[data-ping]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.getElementById('pingTitle').textContent = 'Split ' + btn.dataset.ping;
+      document.querySelectorAll('.crew-chip').forEach(c => {
+        c.classList.remove('sent');
+        if (c.dataset.friend === 'Nina') c.textContent = 'Nina (nearby)';
+        if (c.dataset.friend === 'Tobi') c.textContent = 'Tobi (3m ago)';
+        if (c.dataset.friend === 'Link') c.textContent = 'Copy link';
+      });
+      document.getElementById('pingDrawer').classList.add('open');
+    });
+  });
+
+  document.getElementById('closePing').addEventListener('click', () => {
+    document.getElementById('pingDrawer').classList.remove('open');
+  });
+
+  document.querySelectorAll('.crew-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      chip.classList.add('sent');
+      chip.textContent = chip.dataset.friend === 'Link' ? 'Copied!' : 'Pinged ' + chip.dataset.friend;
+    });
+  });
+
+  document.getElementById('stampBtn').addEventListener('click', () => {
+    if (stamped) { resetStamp(); return; }
+    stamped = true;
+    secondsLeft = 299;
+    document.getElementById('rubberStamp').classList.add('visible');
+    const btn = document.getElementById('stampBtn');
+    btn.classList.add('redeemed');
+    btn.textContent = 'Redeemed · Tap to reset demo';
+
+    const timerEl = document.getElementById('liveTimer');
+    timerEl.style.color = '#E8412C';
+    const tick = () => {
+      const m = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+      const s = String(secondsLeft % 60).padStart(2, '0');
+      timerEl.textContent = m + ':' + s;
+      if (secondsLeft > 0) secondsLeft--;
+    };
+    tick();
+    timerInterval = setInterval(tick, 1000);
+  });
+
+  document.getElementById('toggleSoldout').addEventListener('click', () => {
+    switchPhoneScreen('pass');
+    document.getElementById('soldoutBox').classList.toggle('visible');
+  });
+
+  document.getElementById('jumpAltBtn').addEventListener('click', () => {
+    const d = deals.doener;
+    document.getElementById('passDealTitle').textContent = d.title;
+    document.getElementById('passShopName').textContent = d.shop;
+    document.getElementById('passDist').textContent = d.dist;
+    document.getElementById('cashierCode').textContent = d.code;
+    document.getElementById('soldoutBox').classList.remove('visible');
+    resetStamp();
+  });
+
+  /* ================= SCROLL-SPY NAV ================= */
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = ['logos', 'brand', 'app', 'naming'].map(id => document.getElementById(id));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(s => s && io.observe(s));
+  }
+</script>
+</body>
+</html>

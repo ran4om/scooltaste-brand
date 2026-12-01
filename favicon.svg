@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1738E6"/>
+  <g transform="rotate(-6 32 32)">
+    <path d="M9 21C9 19.34 10.34 18 12 18H52C53.66 18 55 19.34 55 21V27.2C52.4 27.65 50.5 29.6 50.5 32C50.5 34.4 52.4 36.35 55 36.8V43C55 44.66 53.66 46 52 46H12C10.34 46 9 44.66 9 43V36.8C11.6 36.35 13.5 34.4 13.5 32C13.5 29.6 11.6 27.65 9 27.2V21Z" fill="#FFD426"/>
+    <text x="32" y="38.2" text-anchor="middle" fill="#121316" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="21" letter-spacing="-1.2">sC</text>
+  </g>
+  <circle cx="51" cy="14" r="4.5" fill="#E8412C"/>
+</svg>
